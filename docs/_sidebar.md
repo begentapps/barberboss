@@ -1,0 +1,6 @@
+- [Home](/)
+- [How to play](how-to-play.md)
+- [Styles and career](game-options.md)
+- [Screenshots](screenshots.md)
+- [Versions](versions.md)
+- [Privacy policy](PRIVACY.md)
